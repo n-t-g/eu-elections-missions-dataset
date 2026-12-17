@@ -1,0 +1,4 @@
+# Archives to download, made by scripts/compress_raw.sh
+/___zip___/
+/data/*.xz
+/data/*.zip
