@@ -1,0 +1,7 @@
+# Python 3.12. CPU install: uv pip install --torch-backend cpu -r requirements.txt
+docling==2.159.1
+openpyxl==3.1.5
+py3langid==0.4.0
+pymupdf==2.2
+requests==2.34.2
+torch==2.16.0
